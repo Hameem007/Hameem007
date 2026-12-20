@@ -4,7 +4,7 @@
 
 **Full-stack developer from Bangladesh: I build e-commerce stores, web apps and handy tools**
 
-<a href="https://t.me/tahmeed_hameem"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
+<a href="https://t.me/Hameem007"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
 <a href="https://x.com/tahmeed_hameem"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
 <img src="https://komarev.com/ghpvc/?username=Hameem007&style=for-the-badge&color=0b4a32&label=Profile+views" alt="Profile views"/>
 
@@ -17,7 +17,7 @@
 - 🛒 Building **Bengali-first online stores** for Bangladeshi brands: storefront, admin panel, COD and bKash checkout
 - ⚡ Working mostly with **Next.js, TypeScript, FastAPI and PostgreSQL**
 - 🌱 Sharing my projects as **open source** so anyone can use them
-- 💬 Reach me on [Telegram](https://t.me/tahmeed_hameem)
+- 💬 Reach me on [Telegram](https://t.me/Hameem007)
 
 ### 🛠️ Tech stack
 
